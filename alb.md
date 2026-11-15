@@ -1072,6 +1072,770 @@ She held out a folded piece of parchment. Nora took the letter.
 
 Closing the door, Nora looked down at the letter in her hand. She opened it, read it and smiled.
 
----
+## Chapter 13
+
+Wintergarde Keep had seen better days, but that could be said of most places in Northrend.
+
+The Fourth War was finally over. Its end had brought some measure of peace to the Alliance, although the soldiers stationed in Dragonblight had quickly discovered that peace did not necessarily mean an absence of work. The dead still wandered beyond the walls, the roads remained dangerous, and the cold had never cared much for politics.
+
+For Nora Silvercrest, however, the change of scenery was welcome. It had been a little over four months since her unexpected adventure in the Arathi Highlands. Four months since a mysterious warrior with a ridiculous sense of humor had dragged her out of trouble, carried her halfway across the Eastern Kingdoms, and left her with a letter at Quel'danil Lodge.
+
+Four months since she had last seen Albireo. Not that they had stopped speaking entirely. Quite the opposite, in fact.
+
+The first letter Nora sent him had been addressed to the place he had mentioned in the letter he left for her in the Hinterlands. It had taken weeks to find him, and she'd nearly given up hope until a reply arrived at the Silvercrest house in Stormwind. Even though it was short, it managed to include a joke about priests despite her having explained, several times, that she was a paladin.
+
+After that, more letters followed. Some traveled through Dalaran, others through military couriers or whatever unfortunate messenger Albireo could persuade to carry them. Nora wrote about her duties with the Order of the Silver Hand, her mother, the little things she encountered on the road, and the uncertainty surrounding her sister Clare. Albireo's replies tended to be shorter. He complained about his assignments, made questionable jokes, and occasionally offered a kind word that Nora would find herself thinking about for days afterward.
+
+His last letter had arrived less than two weeks ago.
+
+Now Nora stood in Wintergarde's busy courtyard wearing the red and gold attire she favored for travel and fighting. Instead of a proper skirt, a tabard covered the front and back of her body, but left her beautiful legs free to move.
+
+She had come north on Order business, carrying supplies and several sealed messages for the local chaplains. With those deliveries complete, she had the rest of the afternoon to herself. 
+
+A small merchant's stall had caught her attention. Among the woolen gloves, carved charms, and other curiosities was a delicate silver pendant shaped like a snowflake.
+
+"That's quite pretty," Nora said, lifting it toward the afternoon light.
+
+"For someone special?" the merchant asked.
+
+"My mother, perhaps. Although she'd probably tell me I spent too much on it."
+
+The merchant smiled. "Then don't tell her how much it cost."
+
+Nora laughed.
+
+Neither of them noticed the two soldiers standing on the battlements overlooking the courtyard.
+
+"See the blonde over there?" Private Harlan asked, nudging his companion.
+
+Private James followed his gaze. "The one by the merchant?"
+
+"Aye. That's a pretty one."
+
+"Look at the emblem on her shield, you idiot. Silver Hand."
+
+"What does that have to do with anything? Paladins can be pretty."
+
+"Never said they couldn't. Just saying she could probably knock you through a wall."
+
+"Well, I wouldn't mind finding out."
+
+"You two planning to guard this keep?" a voice interrupted.
+
+Both privates straightened immediately. Albireo was behind them with that same unmistakable helm hiding his face. The Alliance insignia on his equipment marked him as attached to the 7th Legion contingent operating out of the keep.
+
+"Sir!" Harlan exclaimed. "We were observing the courtyard, sir."
+
+"Very observant. Anything else? Enemy movement? Undead? A frost wyrm?"
+
+"No, sir."
+
+"Excellent. Then who is the mysterious woman that's apparently more interesting than all three?"
+
+James pointed discreetly. Albireo leaned toward the battlement and looked down. He recognized her at once. Nora was examining a pendant, her short golden hair moving gently in the wind. She still had that same cheerful expression he'd remembered from the Hinterlands. The sight of her made him pause longer than he intended.
+
+He knew she was coming north, she'd mentioned that in her latest letter. He simply hadn't imagined that it would be the same keep he was stationed at.
+
+"Huh," he said at last.
+
+"Sir?" Harlan asked.
+
+"Private Patrick. Go down there and ask the lady to come see me in the command quarters. Tell her Supervisor Albireo wants a word. Politely."
+
+"It's Harlan, sir."
+
+"Right. Carry on, Martin."
+
+James turned away to hide his laughter.
+
+Albireo watched Nora for another moment before returning to his duties. Beneath the helm, he was smiling.
+
+## Chapter 14
+
+Nora was paying for the pendant when a young soldier approached her.
+
+"Excuse me, miss. Are you Lady Nora Silvercrest?"
+
+She blinked in surprise. "Just Nora is fine. Can I help you?"
+
+"Private Harlan, ma'am. Supervisor Albireo requests your presence in the command quarters. He says it concerns a possible assignment."
+
+For a moment, Nora simply stared at him.
+
+"I'm sorry. Did you say Albireo?"
+
+"Yes, ma'am."
+
+"Tall? Rather rude? Always wears a helm?"
+
+Harlan looked relieved. "That's the one."
+
+A smile spread across Nora's face.
+
+"Oh, that sneaky man."
+
+Harlan decided it was safer not to comment. A few minutes later, he escorted her through Wintergarde's stone corridors to a modest office overlooking the inner yard. Several maps covered one wall, while the desk was cluttered with reports, sealed correspondence, and a half-finished mug of something that smelled suspiciously like strong coffee.
+
+Harlan knocked.
+
+"Sir? Lady Silvercrest is here."
+
+"Send her in."
+
+The private opened the door. Nora stepped inside, and there he was, exactly as she remembered him.
+
+"Dismissed, Private," Albireo said.
+
+Harlan saluted and left them alone. For a few seconds, Nora said nothing. She simply looked at him, hands resting on her hips.
+
+"Well, well," she finally began. "If it isn't the mysterious gentleman who has been writing me letters from every corner of Azeroth."
+
+"Madam non-priestess," Albireo greeted her. "You found me."
+
+"You knew I was coming to Northrend!"
+
+"Did I?"
+
+"I told you in my last letter!"
+
+"Ah. That would explain it."
+
+Nora narrowed her eyes, trying her best not to laugh. He rose from his chair and extended a hand toward her.
+
+"Welcome to Wintergarde."
+
+Nora stared at his hand.
+
+"Really, Albie?"
+
+"What?"
+
+"A handshake?"
+
+"We're at work. Have to be professional."
+
+She ignored his offered hand, stepped forward, and threw her arms around him. Albireo made a surprised noise, more from the force of her enthusiasm than from any discomfort. Then he rested both arms around her, holding her close. Nora closed her eyes for a moment, she had missed him more than she wanted to admit.
+
+"There," she murmured. "Much better."
+
+"You're going to dent my armor."
+
+"Good. Maybe next time you'll give me a proper greeting."
+
+He chuckled. When they finally separated, Nora sat on the edge of his desk instead of the empty chair opposite it. Albireo returned to his seat, and she immediately leaned closer to inspect his helm.
+
+"Still wearing this dreadful thing, I see."
+
+"It's a fashion statement."
+
+"Your sister's glue must be truly remarkable."
+
+"Family tradition. Very powerful magic."
+
+Nora giggled, running a fingertip along one of the metal ridges. Then her expression softened.
+
+"I'm glad you're well, Albie. Your letters are terrible at telling me whether you're actually alive."
+
+"I write them, don't I?"
+
+"Sometimes two weeks late."
+
+"Quality takes time."
+
+"You once sent me an entire page about how a goblin charged you seven gold to repair a boot."
+
+"And it was a crime worth documenting."
+
+Nora laughed again.
+
+"And the Plaguelands?" she asked after a moment. "That mysterious business you had when we parted. Did you find the person you were looking for?"
+
+Albireo leaned back.
+
+"I found some answers."
+
+"Good answers?"
+
+"Some of them."
+
+She waited, but the helm gave nothing away.
+
+"Still a mystery, then," Nora said.
+
+"You know me."
+
+"Unfortunately, I do."
+
+He reached toward a folded map on the desk.
+
+"Speaking of mysteries, there's a reason I wanted to see you."
+
+Nora was surprised. "Oh?"
+
+## Chapter 15
+
+Albireo spread the map across the desk and placed a finger on the northeastern stretches of the Grizzly Hills.
+
+"A patrol picked up information about a small band of Drakkari operating out of some old ruins near Drak'Zin. They've been raiding travelers and collecting anything valuable enough to carry. Last week they attacked a supply convoy heading toward an Alliance outpost."
+
+"Was anyone hurt?" Nora asked.
+
+"A couple of guards. Nothing fatal. But they took something we need back."
+
+He retrieved a rough sketch from beneath the map. It depicted a circular silver reliquary surrounding a golden stone, with the symbol of the Light engraved around its rim. Nora leaned over to inspect it.
+
+"A Dawnward Seal," she said. "I've seen one in the Order's archives. They're used to preserve blessings over places that might otherwise be vulnerable to corruption."
+
+"Well, the trolls apparently thought it was shiny enough to steal."
+
+"You can't simply sell something like that in a market."
+
+"Don't tell the trolls. You'll ruin their business plan."
+
+Nora shook her head, smiling.
+
+"And you want to recover it?"
+
+"The 7th Legion wants it recovered before someone figures out how to misuse it. The Order would probably like it returned, too. I've been given permission to take a small party."
+
+"How small?"
+
+"Two people."
+
+Nora glanced at the map, then back at him.
+
+"You and me?"
+
+"Unless you have a third person hiding behind that tabard."
+
+"Albie!"
+
+"What? Seems like a reasonable question."
+
+She tapped the sketch again. "There are plenty of paladins who could help you recover this."
+
+"Sure. But I know one who can handle a sword, put a man back together after he does something stupid, and tolerate my company for more than five minutes."
+
+"I see. Reliable, am I?" she said, smiling.
+
+"Occasionally."
+
+Nora slipped off the desk and walked around his chair.
+
+"So what you're saying, Albie, is that you want to spend a whole day alone with me, in a beautiful forest, looking for treasure?"
+
+"And potentially getting stabbed by trolls. Don't forget that part."
+
+"Are you asking me on a date?"
+
+Albireo let out a low laugh.
+
+"If you want to call it a date, go ahead. Very romantic. We'll take in the scenery, kill a few trolls, steal their valuables, and try not to die."
+
+"How could a girl refuse?"
+
+She leaned down and hugged him around the shoulders.
+
+"I'd love to come."
+
+For a moment his gloved hand rested over hers.
+
+"Good. We leave at first light."
+
+"First light? You certainly know how to spoil a lady."
+
+Albireo was still laughing when the door suddenly opened.
+
+"Sir!" Private Harlan blurted. "James says the quartermaster wants to know whether you're taking the gryphon reserved for the southern patrol!"
+
+Nora straightened up, though her hands remained on Albireo's shoulders.
+
+Albireo slowly turned his helm toward the private.
+
+"Do you know what knocking is, Private?"
+
+Harlan froze.
+
+"S-sorry, sir."
+
+"It's an ancient military technique. You make a noise against the door, and then you wait for someone to tell you to enter. Very complicated."
+
+"Yes, sir. Sorry, sir."
+
+"Tell James we're taking the larger gryphon. Double saddle. And tell the quartermaster I promise not to fly it into a mountain."
+
+"Yes, sir!"
+
+Harlan saluted, then hesitated when he glanced at Nora.
+
+"Anything else, Private Stephen?" Albireo asked.
+
+"It's Harlan, sir."
+
+"Then why are you still here, Kevin?"
+
+The door shut so quickly Nora nearly burst into laughter.
+
+"You know, he must think we're terribly unprofessional."
+
+"Probably."
+
+She tilted her head, considering him.
+
+"Albie?"
+
+"Hmm?"
+
+"Before I go... did you really miss me?"
+
+He was quiet for a few seconds.
+
+"Nora, I could've asked any paladin stationed here to come with me."
+
+She looked at him, surprised by the sincerity in his voice.
+
+"I know," she said.
+
+Albireo gave her hand a squeeze before letting go.
+
+"Get some rest, woman."
+
+## Chapter 16
+
+Nora barely slept that night. She had returned to the quarters assigned to the Silver Hand delegation and laid out her equipment with unusual care. Her sword was sharpened, her shield polished, and her small supply bag packed with bandages, spare clothing, water, and a few healing salves. She also wore a cloak around herself, since the cold of Dragonblight was less forgiving than Stormwind.
+
+By sunrise, she was waiting near Wintergarde's gryphon station. Albireo arrived a few minutes later, carrying a rolled map, two small packs, and enough weapons to suggest he expected the entire troll population of Northrend to come after them.
+
+"Good morning, madam non-priestess."
+
+"Good morning, Albie."
+
+Her eyes went straight to the gryphon standing behind him. It was a beautiful animal, larger than most she'd seen, with dark brown feathers and a golden crest. The creature watched her approach and lowered its head.
+
+"Oh, aren't you gorgeous?"
+
+Nora immediately began scratching the feathers along its neck. The gryphon let out a pleased rumble and pressed into her hand.
+
+"Clearly, the taxi bird likes you," Albireo grunted. "Maybe I'll let you negotiate with the trolls, too."
+
+Harlan approached with the last of their supplies.
+
+"Everything's ready, sir. Double saddle's secured, and you've got enough feed for the return trip."
+
+"Good work, Jeffrey."
+
+"Harlan, sir."
+
+"Right. You and James keep an eye on things until we're back. Try not to lose the keep."
+
+"Yes, sir."
+
+Nora drew her cloak around the red and gold of her outfit before climbing into the rear saddle. Albireo settled in front of her. The arrangement was comfortable enough, although it left very little room between them, so she slipped her arms around his waist and leaned forward, resting her cheek against the back of his shoulder.
+
+Albireo looked down at her hands.
+
+"Woman, you're supposed to secure yourself to the saddle."
+
+"I am secure."
+
+He sighed but made no effort to move her arms. With a beat of its wings, the gryphon launched itself into the air.
+
+As they traveled east, the snow gradually changed into wooded slopes, since Grizzly Hills were greener and warmer than Dragonblight. They landed a little south of the Ruins of Drak'Zin, in a clearing sheltered by tall pines.
+
+"Don't wander too far," Nora told the gryphon, giving its neck another pat.
+
+"You're talking to the bird again," Albireo said.
+
+"Someone has to be nice to him."
+
+"I'm nice."
+
+Nora looked at him. "You called him a taxi bird."
+
+"And he did an excellent job. Five stars."
+
+Nora shook her head.
+
+Albireo unrolled his map against a fallen log.
+
+"Scouts put the trolls here. Small group, maybe six or seven. They seem to be using a shrine at the edge of the ruins. We go in quietly, find the reliquary, and come back."
+
+They followed a narrow trail through the trees. The forest smelled of damp bark, pine needles, and cold earth. Sunlight filtered through the branches in golden shafts, illuminating the moss that covered the fallen trunks. Occasionally a bird would call from somewhere above them, and Nora spotted a stag between the trees at one point.
+
+Beyond the trees stood a cluster of ruined stone walls. Crude wooden spikes had been driven into the ground around the old entrance, and several weathered troll masks hung from ropes. A trail of smoke came from a campfire near the center. Two Drakkari warriors were there.
+
+"There," Albireo whispered.
+
+Nora crouched beside him behind a pine trunk.
+
+"I see them."
+
+"Think you can get past without being noticed?"
+
+"Probably."
+
+The first part of their approach went smoothly. Nora kept her shield close to her side as they moved around the perimeter of the ruins, using the trees and broken masonry for cover. They reached a stone wall overlooking what had once been an open courtyard. At its center there was a small altar decorated with bones, hanging charms, and strips of dyed cloth. A Drakkari shaman knelt before it, muttering in his own language, with three other trolls nearby. And there, on a slab of stone, rested the object they had come to recover, the Dawnward Seal. Even from a distance, Nora recognized it.
+
+"That's it," she whispered.
+
+"Excellent. Let's steal it."
+
+They waited until the shaman moved away from the altar. Albireo counted the guards again, considering the best route through the camp, but Nora noticed something he hadn't. A line of small bones had been strung across their chosen path, almost invisible in the shade.
+
+She caught Albireo's wrist before he stepped into it. He looked back at her. She pointed.
+
+"See?" she whispered.
+
+He examined the trap and nodded once.
+
+"Good catch."
+
+Nora smiled. "I'm useful for more than healing, you know."
+
+"Let's not get carried away."
+
+Together, they climbed over the lower section of the wall and went into the courtyard. For a few moments, it seemed their plan would actually work, then one of the trolls shouted out behind them. One of the patrolling trolls returned early.
+
+Albireo sighed as the other trolls moved to attack them.
+
+"Well. So much for the stealth bonus."
+
+The first troll charged before Nora had time to answer, but Albireo intercepted him. Nora moved to Albireo's flank, with her shield raised. A second troll lunged at her with an axe. She caught it against her shield and pushed forward. Holy magic burst across the shield and threw her attacker off balance, then she followed with a Crusader Strike from her sword.
+
+"Not bad, madam non-priestess!" Albireo called.
+
+"I told you I could fight!"
+
+Another troll scrambled down from the ruined wall. Albireo intercepted him with a slash, forcing him away from Nora. For a few seconds the two of them exchanged blows before Albireo caught the troll's weapon against his own and drove him backward into a broken pillar. Meanwhile, the shaman at the altar began chanting.
+
+"Albie!" Nora warned.
+
+The spell struck the ground, exploding in a shower of sparks. Nora lifted her shield and called upon the Light, surrounding herself with a bubble that absorbed the worst of the blast.
+
+"I'll get the shaman," Albireo shouted. "You take the ugly one!"
+
+Nora looked toward the troll lumbering at her with a massive wooden club.
+
+"Which one?"
+
+"Good point!"
+
+He ran toward the altar. Nora barely had time to brace before the club came down. It struck her shield hard enough to make her knees bend, but she held firm. The troll lifted it again, roaring. She rolled to the side, let the weapon crash against the stones, then she raised her sword.
+
+"By the Light!"
+
+Across the courtyard, Albireo had reached the shaman. The Drakkari snarled and drew a jagged ritual blade, using it to parry Albireo's first attack. Their weapons clashed twice, then the shaman released a Lava Burst directly into Albireo's chest. He staggered backward, but the shaman struck again. Albireo dodged most of the blade, avoiding a serious wound, but its edge tore a shallow line across his side, just below the ribs.
+
+"Albireo!"
+
+"I wish they hadn’t taken my interrupt."
+
+Before she could reach him, another troll emerged from behind the altar and raised a spear. Nora hurled her shield toward him with a burst of holy power. The shield struck the troll in the chest, knocking him back against the altar. As it returned to Nora's hand, Albireo seized the opening she'd created.
+
+He hit the shaman with his sword. When the remaining warrior tried to flee through the broken archway, Albireo stopped him before he could reach it. Then, suddenly, the courtyard was quiet.
+
+"Well," Albireo said at last. "That went pretty well."
+
+Nora stared at the blood on his armor.
+
+"You got wounded."
+
+"Barely."
+
+"Alb."
+
+"Scratched, really."
+
+She approached him with a look that made even his sense of humor hesitate.
+
+"Sit down."
+
+"Yes, ma'am."
+
+He settled onto a low stone block while Nora knelt beside him. She loosened the fastenings of his armor and pulled the damaged part aside to inspect the wound. It wasn't deep, but the cut had bled more than she'd expected.
+
+"You were lucky," she said.
+
+She placed her hands over the wound and closed her eyes. The torn flesh knitted together beneath her fingertips, leaving only a small mark.
+
+"There, better now…" she said."
+
+"You know, I could get used to this."
+
+Nora looked up.
+
+"What?"
+
+"Me getting hurt. You putting your hands all over me."
+
+She blushed, then laughed. He tilted his helm toward her.
+
+"I guess I may have to keep you around."
+
+They returned to the altar and found the Dawnward Seal still resting on its slab. Nora removed the charms surrounding it and held the reliquary in both hands.
+
+"Beautiful," she murmured.
+
+"Worth the trouble?" Albireo asked.
+
+"Absolutely."
+
+Nora secured the relic inside a compartment of her bag. With their objective complete, they made their way out of the ruins and into the forest, but neither of them was in a particular hurry to return to the gryphon.
+
+## Chapter 17
+
+They stopped beside the river. Albireo set down their bags and leaned against a fallen tree.
+
+"So," he said, "good date?"
+
+Nora laughed.
+
+"A little more blood than I was hoping for, but otherwise quite lovely."
+
+He chuckled, and she moved closer to him. For a moment they simply stayed there, listening to the water.
+
+"I was worried about you," she admitted.
+
+"Over that little scratch?"
+
+"You know what I mean."
+
+He looked down at her.
+
+"I meant what I wrote in my letters, you know."
+
+"Which part? The one where you said I was an insufferable idiot?"
+
+"That too." She laughed.
+
+"I missed you too, Nora."
+
+The words were simple but she smiled as though he just offered her something precious. Nora leaned forward until her forehead rested gently against his helm. His arms tightened around her, drawing her closer. Her fingers traced the edge of his helm, and after a moment, he drew her onto his lap.
+
+"We really should head back," she said.
+
+"We should."
+
+Neither of them stood up though. He spread Nora’s traveling cloak over the soft grass beside the stream. Nora helped him, still smiling.
+
+Nora pulled the tabard up over her head, letting it drop onto the grass. She unfastened the rest of her top and shrugged it off, then pushed her underlayer down her hips and stepped out of it. She climbed back onto his lap fully naked and worked open his trousers. His cock was already hard. She wrapped her hand around it, stroked once, then moved forward and guided the head against her wet pussy. She sank down slowly, taking him until she was seated fully on him, with her thighs spread wide. 
+
+“Fuck… Albie.” Her hands braced on his chest as she started to move, rolling her hips up and down. Every downward grind took him deep, her pussy gripping him tight as she lifted herself and dropped. 
+
+Albireo put his hands on her ass, squeezing and guiding her as she was riding him. Nora’s head tipped back, gasping and moaning with every thrust she took. She leaned forward again and kept the pace. Boobs bounced. She ground down harder, chasing the angle that made her gasp, and Albireo met her from below with upward thrusts. Nora’s thighs started to tremble and she clenched around him, riding through it.
+
+After a while, Albireo drew Nora close and gently changed their positions, him settling above her in a mating press position, laying Nora back on the spread cloak. He pushed her legs up and apart, his cock still buried deep. He drove in with heavy thrusts, the angle helped a lot in letting him sink to the hilt every time. Nora’s legs were locked around him as he fucked her.
+
+“Don’t stop,” she breathed, pulling him closer.
+
+He didn’t. He kept the pace, his cock stretching her as he stayed buried. Nora’s moans grew louder and louder. Albireo gripped her thighs tighter, holding her open as he thrust harder, the wet sound of her pussy taking him so well. She came again, clenching hard one more time around him. He came just a moment later, spilling his semen inside her, still buried to the hilt.
+
+Later, they lay together on the cloak as the sounds of the forest returned around them. Nora rested her head against Albireo's chest. They remained there a little longer, until the growing shadows reminded them that they still had a journey ahead. Nora dressed again then she took up her sword and shield.
+
+## Chapter 18
+
+By the time Nora and Albireo returned to the clearing, the gryphon had apparently decided that an afternoon spent sleeping beneath a pine tree was preferable to any other possible activity.
+
+It opened one eye when they approached.
+
+"Hello again, handsome," Nora greeted it.
+
+The animal stretched its wings and gave her a nudge.
+
+"Unbelievable," Albireo muttered. "It likes you more than anyone I’ve seen."
+
+"Of course it does."
+
+They secured their equipment to the saddle. Nora checked the padded compartment containing the Dawnward Seal one last time, satisfied that the relic was safe. Albireo mounted first and offered her a hand. The gryphon took flight again. For now, there was no need to ask what happened next. They still belonged to different orders, carried different obligations, and had more than a few secrets between them. 
+
+Wintergarde Keep came into view beneath the pale sky. Torches burned along the battlements, and the watchmen at the gates were beginning to change shifts. The gryphon circled once over the courtyard and descended toward the landing platform.
+
+The gryphon had barely folded its wings when Private James came hurrying across the platform, Harlan following a few steps behind.
+
+"Sir! You're back," James said. 
+
+Harlan noticed the padded case fastened to Albireo's pack.
+
+"Is that the relic, sir?" Harlan asked.
+
+"Unless the trolls packed us a lunch. Tell the chaplain we have something for him."
+
+"Right away, sir."
+
+Harlan started off at a brisk pace, only to be called back.
+
+"And, Private Dennis."
+
+"Yes, sir?"
+
+"Good work looking after the keep."
+
+Harlan stared at him for a moment.
+
+"Thank you, sir."
+
+He walked away without bothering to correct him. James looked as though he might burst from the effort of holding back his laughter.
+
+They brought the Dawnward Seal to the chaplain attached to Wintergarde's Alliance garrison. Nora explained where it had been found and the traces of troll magic that still clung to its casing. The older man promised to keep it under protection until the Silver Hand could arrange its return.
+
+There were a few questions about the ruins, the trolls, and their route through the forest. Albireo answered most of them with as little detail as possible.
+
+Outside, the sky had deepened to a dark blue. A few snowflakes drifted over the courtyard, disappearing against the stones. The day had been wonderful. Better than Nora hoped, really. She had fought beside him, laughed with him, held him in her arms. But they were back now. He had his duties, and she had hers.
+
+"Albie?" she asked.
+
+"Hmm?"
+
+"Would you have supper with me?"
+
+"Wasn't planning to starve, no."
+
+"I mean just the two of us."
+
+He looked at her for a moment, then nodded.
+
+"Sure. I know somewhere we can talk without those two idiots coming in every five minutes."
+
+They found a quiet room adjoining the officers' mess, with a small table, two chairs, and a hearth. Their supper was nothing special, just stew, bread, a little cheese, and a jug of watered wine. Albireo managed to complain about each item.
+
+Nora did most of the talking at first, telling him about her adventures. After a while, their plates were empty and Nora realized she was running out of stories to tell.
+
+"Albie, can I ask you something?"
+
+"Alright."
+
+Nora folded her hands in her lap.
+
+"What are we?"
+
+For once, he had no joke ready.
+
+"What do you mean?"
+
+"I mean us." She looked up again. "Is there a future for us?"
+
+Albireo leaned back in his chair.
+
+"You're asking me to predict the future? Woman, I can't even predict what my men will eat tomorrow."
+
+Nora didn’t laugh this time.
+
+"I don't know," he said at last.
+
+She studied him. "You don't know yet? Or you don't think there is?"
+
+"I've still got things to do. Places I need to go. Things from before we met that haven't been resolved. I can't promise where I'll be next month, much less next year."
+
+"Would you want to try?" she asked.
+
+He was silent.
+
+Nora felt her stomach tighten. She had expected an awkward answer, perhaps an evasive one. She hadn't expected how much the silence would hurt.
+
+"I care about you," he said finally. "You know that, right?"
+
+"I think so. But why does it feel like you're always halfway out the door?"
+
+"Because most of the time I am."
+
+Nora looked away. She wished he had made a stupid joke. She wished he had said something outrageous enough for her to get angry and laugh at him later. Instead, he had given her a completely straightforward answer.
+
+"I suppose that's fair," she said.
+
+"Nora…"
+
+"No, it's alright. I'm glad you told me."
+
+Nora withdrew her hand and smoothed her outfit. She thought of the letters they had sent to each other, the silly stories and the rare tender words.
+
+"For what it’s worth, I don't regret any of it," she told him. "You've made me very happy, Albie."
+
+"Then why do you sound like you're saying goodbye?"
+
+She looked at him with glistening eyes.
+
+"Because I think I have to."
+
+## Chapter 19
+
+Albireo stood up.
+
+"Wait," he said. "Are you saying you don't want me to write anymore?"
+
+It was the one question she hoped he wouldn't ask.
+
+"Every letter makes me happy for a day or two. Then I spend the next few weeks wondering when I'll hear from you, or when I'll see you, or whether you've been dead somewhere and no one's thought to tell me. And when you write something sweet, I convince myself it means more than it does. I start imagining things. A home, perhaps. You visiting Stormwind. Meeting my mother properly, although the Light knows what she'd make of you."
+
+"Probably throw me out."
+
+"Probably," Nora agreed.
+
+He walked closer to her. "You deserve someone who can give you those things," he said.
+
+Nora turned her head, embarrassed by the tears.
+
+"I’ll leave with the Silver Hand delegation tomorrow morning."
+
+Albireo nodded.
+
+Neither of them slept much that night. By morning, a snowfall had covered Wintergarde's rooftops.
+
+"Morning, madam non-priestess."
+
+She smiled.
+
+"Good morning, Albie."
+
+A gryphon was saddled nearby. Private Harlan was checking its straps while James carried a bundle of supplies to a second mount. Both young men looked up as Nora approached.
+
+"Morning, my lady," Harlan said. "Safe travels."
+
+"Thank you, Private."
+
+She climbed onto the gryphon. Albireo took a step back as the animal spread its wings. Nora looked at him one last time.
+
+"Goodbye, Albie."
+
+He lifted a hand.
+
+"Goodbye, Nora."
+
+The gryphon leapt from the platform and rose over the battlements, carrying her away into the pale morning sky. Albireo remained where he was until she disappeared into the clouds.
+
+"Harlan."
+
+The private blinked.
+
+"Yes, sir?"
+
+"Go find James. We've got work to do."
+
+Harlan saluted and left. For once, Albireo hadn't gotten his name wrong.
+
+## Chapter 20
+
+A week after Nora’s return to Stormwind, she took out the little bundle of letters she kept in a drawer. Then she took out a clean sheet of parchment that was alongside them.
+
+*Dear Albie,*
+
+*I've been thinking about our conversation at Wintergarde. I hope you know how much that day meant to me. I will remember the flight, the forest, and the look of the afternoon sunlight on the river for a very long time. And yes, I'll even remember the trolls fondly, though you must not tell anyone.*
+
+*I think I love you. Perhaps I have for longer than I realized. However, I also understand what you told me. Your life is taking you somewhere I cannot follow, and you cannot promise to make room for me in it. I believe you, and I won't ask you to become someone else for my sake.*
+
+*But I also cannot keep waiting for our next meeting, and for our next meeting to become a life together. I have a life of my own to live, too. My duties, my family, and Clare, whom I still hope to find alive.*
+
+*So this will be my last letter. Please don't think of it as a bad thing. I am grateful for every moment we shared, and I hope the road is kind to you. Wherever it takes you, I hope you find what you've been looking for.*
+
+*Thank you for coming into my life, even if only for a little while.*
+
+*With love,*
+
+*Nora*
+
+She read it once, folded it, and sealed it before she could change her mind. The following morning, she entrusted it to a courier.
+
+Three weeks passed. Albireo had sent her a response letter. The envelope was thick, probably several pages. Perhaps he finally wrote everything she wanted to hear. Perhaps he only apologized. She would never know unless she opened it.
+
+However, whatever he had written, it could not change the choice she made for herself, so Nora took the envelope to her bedside drawer, placed it there and closed the drawer.
 
 **END.**
