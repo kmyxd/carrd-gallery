@@ -218,9 +218,15 @@ Saria kissed Nora again, this time on her nethers, licking deep until she could 
 
 "That was amazing," Nora breathed, pressing a kiss to Saria’s temple. "You were incredible, Saria. Thank you." The shieldmaiden then kissed her on the lips.
 
-Returning The Kiss Her Body hot and a bit sweaty of the new Experience She just had Saria's hand move Over Nora's skin though new in these things Saria Managed to find multiple of Nora's pleasure points during there passion slowly unlocking there lips Saria smiles "Thank you Nora i... i needed that i think i feel far better now even if i do not understand why" Pressing herself against Nora again she hugs her again tightly and yet none of that monstrous strength is noticeable on Saria slowly letting go Saria smiles even brighter as she tries to stand up but only manages to sit "Weird my legs are wobbly is this because of the?
+Returning the kiss, her body hot and a bit sweaty from the new experience she just had, Saria's hand moves over Nora's skin. Though new to these things, Saria manages to find multiple of Nora's pleasure points during their passion. Slowly unlocking their lips, Saria smiles.
 
-Whats it Called Nora?" Her eyes again filled with that curious innocence and yet she cannot help but let them focus for a moment on Nora's beautiful curves but then refocuses on Nora's eyes when her ears move slightly as if She is hearing something but there is clearly no one else in the Area
+"Thank you, Nora. I... I needed that. I think I feel far better now, even if I do not understand why."
+
+Pressing herself against Nora again, she hugs her tightly, yet none of that monstrous strength is noticeable on Saria. Slowly letting go, Saria smiles even brighter as she tries to stand up, but only manages to sit.
+
+"Weird, my legs are wobbly. Is this because of the... what is it called, Nora?"
+
+Her eyes are again filled with that curious innocence, and yet she cannot help but let them focus for a moment on Nora's beautiful curves, but then refocuses on Nora's eyes when her ears move slightly as if she is hearing something, though there is clearly no one else in the area.
 
 Nora smiled, brushing a wet strand of hair from Saria’s face with her thumb.
 
@@ -261,6 +267,8 @@ Nora paused for a bit and continued. “We should head to Darkshire and report e
 After her fight with the first group of satyrs, she seemed entirely unbothered by Nora’s presence. She put on her boots while lying on her back, legs and rear in the air, before rolling over and landing gracefully on her feet, her breasts bouncing with the movement. She continued to dress, snapping her bottom armor and leg guards onto her boots, then hoisting her top into place, squeezing her breasts together. She finished by attaching her shoulder guards, gloves, and belts.
 
 Finally, she picked up her cloak, tossed it into the tent, and looked up at Nora, who was staring, completely baffled by Saria’s lack of modesty. "What? Is it the tent?" Saria asked with a cheerful smile. "Don't worry, Nora. It's larger on the inside!" Saria held the tent flap open for Nora, whose eyes widened as she looked in. The interior was at least twenty meters wide, filled with furniture, rugs, and all kinds of things Saria must have picked up on her travels.
+
+## Chapter 8
 
 On one side stood a very old, intricately carved statue; however, what it was supposed to represent was impossible to figure out, given the pure random weirdness of its design. "I made it myself! Isn't it neat?" Saria proclaimed happily. Nora stood at the entrance of the tent with her breath caught in her throat. One moment, the thing was a simple cloth ball, and in the next, it was basically a full house. Such craziness reminded her of the famous Karazhan tower she had read about, where logic did not apply.
 
@@ -397,6 +405,8 @@ Coming from the sky like a comet, a white form dives. Whatever the creature is, 
 "Shall not harm my mother!" it bellows as it unleashes another massive blast, then dives down towards them, landing before them... "Quickly on my back! Mother, help your friend." Nodding, Saria grabs Nora's arm and helps her climb on the beast's back, settling in the saddle, then jumping over Nora to land at the front of the saddle. "Hold on, Nora!" Nora has only a moment to grab onto Saria's waist as she takes the reins, and the beast spreads its wings and jumps into the sky, unleashing another blast as they climb higher. Ygramul's furious scream follows them. "Shy...
 
 Shyvaria, why are you here? Not that I am complaining, your timing was incredible." As the young dragon flaps her wings, her voice barely comes from over the wind. "I sensed something amiss, so I came immediately just in case, and it seems my hunch was right!" Nodding, Saria checks on Nora. "You alright, Nora? What direction do we need to go for where you live?"
+
+## Chapter 9
 
 Nora was trying to make sense of what she just heard. First, she discovered that Saria was Terin's twin sister. Then she was told her mother was some powerful being from another world, followed by an ancient spider that apparently was also part of the family. And now Saria had a daughter, who happened to be a dragon!? “Wait a moment... did she just call you her mother? Saria, you're a mother?” Nora was certainly curious about the dragon, but there would be plenty of time for questions once they were safely on the ground.
 
